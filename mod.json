@@ -1,0 +1,42 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "tu_nombre.zoom-temporal",
+	"name": "Zoom Temporal",
+	"version": "1.0.0",
+	"developer": "tu_nombre",
+	"description": "Zoom en el menu de pausa.",
+	"settings": {
+		"zoom-speed": {
+			"name": "Velocidad de zoom",
+			"type": "float",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 5.0,
+			"platforms": ["win", "mac"]
+		},
+		"auto-hide-menu": {
+			"name": "Ocultar menu al hacer zoom",
+			"type": "bool",
+			"default": true,
+			"platforms": ["win", "mac"]
+		},
+		"alt-disables-zoom": {
+			"name": "Alt desactiva el zoom",
+			"type": "bool",
+			"default": true,
+			"platforms": ["win", "mac"]
+		},
+		"toggle-menu": {
+			"name": "Mostrar/ocultar menu",
+			"type": "keybind",
+			"default": "Home",
+			"platforms": ["win", "mac"]
+		}
+	}
+}
